@@ -21,6 +21,9 @@ project:
     # --- Data Compilation Descriptions ---
     - file: compilations/index.md
       title: Data Compilations
+      children:
+        - file: compilations/dura_pnas_2025.md
+          title: Coastal Flooding (Dura et al., 2025)
 
     # --- Submission Instructions ---
     - title: Submission Instructions
