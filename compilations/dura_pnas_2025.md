@@ -23,4 +23,4 @@ Climate-driven sea-level rise is increasing the frequency of coastal flooding wo
 - **COVERAGE:** Coastal Washington, Oregon, and northern California.
 - **IN THE VIEWER:** The floodplain and added-flooding polygons from this study are available in the [CPAL Viewer](https://cpal.cascadiaquakes.org/) as a Coastal Flooding overlay, with year and subsidence-scenario selectors.
 - **DATA:** GitHub repositories [Cascadia](https://github.com/DuraGEOSVT/Cascadia) and [Cascadia2](https://github.com/DuraGEOSVT/Cascadia2).
-- **CITATION:** Dura, T., et al. (2025). Increased flood exposure in the Pacific Northwest following earthquake-driven subsidence and sea-level rise. *Proceedings of the National Academy of Sciences*, 122(18). https://doi.org/10.1073/pnas.2424659122
+- **CITATION:** Dura, T., et al. (2025). Increased flood exposure in the Pacific Northwest following earthquake-driven subsidence and sea-level rise. *Proceedings of the National Academy of Sciences*, 122(18), e2424659122.
